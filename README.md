@@ -280,3 +280,22 @@ rendering predictable.
 The bundled Caveat webfont in `public/fonts/Caveat/` is **not** covered by the MIT licence. It is
 licensed separately under the [SIL Open Font License 1.1](public/fonts/Caveat/OFL.txt), which ships
 alongside the font file as that licence requires. Copyright 2014 The Caveat Project Authors.
+
+
+## Data Privacy
+
+breakscale is designed with privacy-by-default principles.
+
+### What we store
+- Account credentials (bcrypt hashed — never plaintext)
+- Activity logs (IP + timestamp)
+- User preferences (your config, nothing sensitive)
+
+### Right to be Forgotten
+DELETE `/api/user` — completely removes all your data within 72 hours.
+
+### Right to Portability
+GET `/api/user/export` — download everything we have about you as JSON.
+
+### Cookies
+We only use strictly-necessary cookies (session). No tracking cookies.
